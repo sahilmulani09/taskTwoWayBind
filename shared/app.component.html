@@ -1,0 +1,31 @@
+  <div class="container">
+<div class="search-wrapper">
+
+ <div class="form-group">
+<input  #product  type="text" class="form-control search-input" placeholder="Search Product">
+ </div>
+
+ <button (click)="onSearch(product)"
+       class="btn search-btn mt-5">Search Product</button>
+  
+  <br>
+  <!-- <p
+    *ngIf="searchValue"
+    [innerHTML]="searchValue"
+    class="alert alert-warning mt-5 search-result">
+  
+  </p> -->
+
+  <p
+  *ngIf="searchValue"
+  [innerHTML]="searchValue"
+  class="alert alert-warning mt-5 search-result"></p>
+
+  <!-- <p
+  ngIf="searchValue"
+  [innerHTML]="searchValue"
+  class="alert alert-warning mt-5 searh-result"
+  ></p> -->
+
+</div>
+</div>
